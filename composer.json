@@ -1,0 +1,12 @@
+{
+    "name": "mrodriguez/agregardescuentos",
+    "description": "agregardescuentos",
+    "authors": [
+        {
+            "name": "Mauricio"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.4"
+    }
+}
